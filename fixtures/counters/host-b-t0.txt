@@ -1,0 +1,10 @@
+# DEMO FIXTURE — synthetic counters, not measured on hardware
+device: host-b
+interface: ens3f0
+timestamp: 2026-01-01T00:00:00Z
+rx_pause: 200
+rx_discards: 0
+rx_out_of_buffer: 0
+tx_discards: 0
+tx_pause: 0
+

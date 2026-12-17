@@ -1,0 +1,2 @@
+run_id,timestamp_utc,host_a,host_b,os_kernel,nic_a,nic_b,link_speed_mtu,rdma_device,test,message_size_bytes,duration_seconds,qps,repetition,throughput_gbps,avg_latency_us,p99_latency_us,retransmissions,evidence_dir,notes
+NOT_RUN,2026-01-01T00:00:00Z,host-a,host-b,Ubuntu-24.04,eth0,eth0,1G/1500,rxe0,ib_write_bw,64,10,1,1,,,,,,example row — replace with measured output

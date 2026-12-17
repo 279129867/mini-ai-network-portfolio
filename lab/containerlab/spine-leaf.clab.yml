@@ -1,0 +1,48 @@
+name: mini-ai-net
+
+mgmt:
+  network: mini-ai-net-mgmt
+  ipv4-subnet: 172.20.20.0/24
+
+topology:
+  nodes:
+    spine1:
+      kind: arista_ceos
+      image: ceos:4.32.2F
+      startup-config: configs/spine1.cfg
+    spine2:
+      kind: arista_ceos
+      image: ceos:4.32.2F
+      startup-config: configs/spine2.cfg
+    leaf1:
+      kind: arista_ceos
+      image: ceos:4.32.2F
+      startup-config: configs/leaf1.cfg
+    leaf2:
+      kind: arista_ceos
+      image: ceos:4.32.2F
+      startup-config: configs/leaf2.cfg
+    host1:
+      kind: linux
+      image: alpine:3.20
+      exec:
+        - ip addr add 10.10.10.11/24 dev eth1
+        - ip link set eth1 up
+    host2:
+      kind: linux
+      image: alpine:3.20
+      exec:
+        - ip addr add 10.10.10.12/24 dev eth1
+        - ip link set eth1 up
+
+  links:
+    # Underlay: every leaf has one /31 link to each spine.
+    - endpoints: ["spine1:eth1", "leaf1:eth1"]
+    - endpoints: ["spine1:eth2", "leaf2:eth1"]
+    - endpoints: ["spine2:eth1", "leaf1:eth2"]
+    - endpoints: ["spine2:eth2", "leaf2:eth2"]
+
+    # Access ports: host1 and host2 are in VLAN 10, extended by VNI 10010.
+    - endpoints: ["leaf1:eth3", "host1:eth1"]
+    - endpoints: ["leaf2:eth3", "host2:eth1"]
+

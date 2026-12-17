@@ -1,0 +1,7 @@
+Port       Name               Status       Vlan     Duplex  Speed Type
+Ethernet1  leaf1-spine1       connected    trunk    full    10G   10GBASE-SR
+Ethernet2  leaf1-spine2       connected    trunk    full    10G   10GBASE-SR
+Ethernet3  host1              connected    10       full    10G   10GBASE-SR
+Ethernet4  host2              notconnect   10       full    10G   10GBASE-SR
+Ethernet5  uplink-spare       connected    trunk    full    1G    1000BASE-T
+

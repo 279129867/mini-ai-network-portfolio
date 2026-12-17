@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+backups/
+.tmp/
+reports/demo/.demo-backup-store/
+reports/real/
+lab/soft-roce/out/
+*.pcap
+*.pcapng
+.DS_Store
+Thumbs.db

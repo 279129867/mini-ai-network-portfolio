@@ -1,0 +1,5 @@
+# Only needed for REAL device / SSH mode.
+# The zero-cost demo uses the Python standard library only.
+netmiko>=4.3
+paramiko>=3.4
+

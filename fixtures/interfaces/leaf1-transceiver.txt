@@ -1,0 +1,7 @@
+Interface  Type         Vendor       Serial    Temp(C) TxPower(dBm) RxPower(dBm)
+Ethernet1  10GBASE-SR   Arista       SN-0001   34.2    -2.8        -3.1
+Ethernet2  10GBASE-SR   Arista       SN-0002   35.1    -2.7        -3.0
+Ethernet3  10GBASE-SR   Arista       SN-0003   36.4    -2.6        -2.9
+Ethernet4  10GBASE-SR   Arista       SN-0004   75.8    -2.5        -12.4
+Ethernet5  N/A          N/A          N/A       N/A     N/A         N/A
+

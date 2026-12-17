@@ -1,0 +1,20 @@
+name: mini-ai-mlag
+
+mgmt:
+  network: mini-ai-mlag-mgmt
+  ipv4-subnet: 172.20.21.0/24
+
+topology:
+  nodes:
+    leaf-a:
+      kind: arista_ceos
+      image: ceos:4.32.2F
+      startup-config: configs/leaf-a.cfg
+    leaf-b:
+      kind: arista_ceos
+      image: ceos:4.32.2F
+      startup-config: configs/leaf-b.cfg
+
+  links:
+    - endpoints: ["leaf-a:eth1", "leaf-b:eth1"]
+
